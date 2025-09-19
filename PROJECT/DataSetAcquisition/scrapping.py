@@ -16,7 +16,7 @@ def r(a, country):
     except:
         return a
 
-api_key = '720a7eb1-c7e4-4db0-ac30-75711eec9686'
+api_key = ''
 ss = StockSymbol(api_key)
 
 countries = ['US','PT','ES','DE', 'AT', 'IT','FR', 'BE','NL','SE','IE','DK','NO','FI','CZ','HU','PL','GR'] 
